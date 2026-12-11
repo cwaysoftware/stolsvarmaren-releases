@@ -1,3 +1,7 @@
+## v1.0.7 -- 2026-12-11
+
+Små förbättringar av utseendet.
+
 ## v1.0.6 -- 2026-12-11
 
 Små förbättringar av utseendet.
